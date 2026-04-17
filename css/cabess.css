@@ -1,0 +1,39 @@
+.cabess {
+    max-width: 1200px;
+    padding: 40px 20px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu-cabess {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+.menu-cabess a {
+    font-size: 1.125rem;
+    line-height: 1.3;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #141414;
+    display: block;
+    background: lightsalmon;
+    border-radius: 5px;
+}
+.btt:hover {
+    transform: scale(1.25);
+    border: 3px solid #a52a2a;
+}
+@media (max-width: 800px) {
+    .cabess {
+        flex-direction: column;
+        gap: 40px;
+        padding: 20px;
+    }
+    .cabess a {
+        background: lightsalmon;
+        border-radius: 5px;
+    }
+}

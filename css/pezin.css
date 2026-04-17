@@ -1,0 +1,53 @@
+.pezin {
+    background: rgb(243, 127, 80);
+}
+
+.pezin-conteudo {
+    max-width: 1200px;
+    padding: 50px 20px 60px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+}
+
+.pezin-txt {
+    font-size: 1.5rem;
+    line-height: 1.33;
+}
+
+.pezin-ctt {
+    display: grid;
+    gap: 20px;
+    justify-self: end;
+}
+
+.pezin-ctt li {
+    font-weight: bold;
+    font-size: 1.5rem;
+    line-height: 1.1;
+}
+
+.pezin-ctt a {
+    color: #000;
+    text-decoration: none;
+}
+
+.pezin-ctt a:hover {
+    text-decoration: underline;
+}
+
+.pezin-copy {
+    font-size: 1.125rem;
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-top: 20px;
+}
+
+@media (max-width: 800px) {
+    .pezin-conteudo {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}
